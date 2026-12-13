@@ -1,0 +1,8 @@
+Task,Model,R2,MAE,RMSE,Unit
+Freight Prediction,A1 Baseline (Price + Product),0.4159,6.82,12.38,BRL
+Freight Prediction,A2a + Same-State,0.5118,5.76,11.11,BRL
+Freight Prediction,A2b + Same-State & States,0.5751,5.18,10.36,BRL
+Delivery Duration,B1 Order + Same-State,0.1841,5.49,8.89,Days
+Delivery Duration,B2 + Customer/Seller States,0.2337,5.3,8.61,Days
+Delivery Duration,B3 + Seller Handling Days,0.3645,4.59,7.84,Days
+Seller Revenue,C Seller Performance Drivers,0.7399,4507.55,11469.76,BRL
